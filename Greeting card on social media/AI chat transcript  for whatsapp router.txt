@@ -1,0 +1,175 @@
+# HackerRank Orchestrate 2026 – AI Chat Transcript
+
+**Project:** AI WhatsApp Notification Router
+
+**AI Tools Used**
+
+* ChatGPT (OpenAI)
+* Google AI Studio (Gemini)
+
+*Submission: HackerRank Orchestrate 2026
+
+---
+
+## Executive Summary
+
+This project was developed with the assistance of AI coding tools for brainstorming, architecture design, code generation, debugging, documentation, and code review. All implementation decisions, integration, testing, debugging, and final submission were performed by the participant.
+
+No API keys, passwords, personal information, or confidential data are included in this transcript.
+
+---
+
+# Session 1 – Project Planning & Architecture
+
+**Tool:** ChatGPT (OpenAI)
+
+**User Request**
+
+* Design an AI-powered WhatsApp Notification Router for the HackerRank Orchestrate challenge.
+* Suggest a scalable and modular architecture.
+
+**AI Assistance**
+
+* Proposed a modular pipeline architecture.
+* Recommended separating the system into independent components including:
+
+  * Dataset Loader
+  * Rule Engine
+  * Context Retrieval
+  * Multimodal Analysis
+  * AI Reasoning
+  * Validation
+  * Confidence Scoring
+  * Output Generation
+* Suggested using dictionary-based indexing for efficient message retrieval.
+
+---
+
+# Session 2 – Dataset Loader Development
+
+**Tool:** ChatGPT (OpenAI)
+
+**User Request**
+
+* Build and debug the dataset loader.
+
+**AI Assistance**
+
+* Generated boilerplate code for CSV loading and validation.
+* Suggested input validation for required dataset files.
+* Assisted with:
+
+  * CSV parsing
+  * Timestamp normalization
+  * Missing value handling
+  * Duplicate record removal
+  * Dictionary-based indexing
+* Helped identify and resolve Python syntax and logical errors during development.
+
+---
+
+# Session 3 – Rule Engine & Processing Logic
+
+**Tool:** Google AI Studio (Gemini)
+
+**User Request**
+
+* Review the routing logic and suggest improvements.
+
+**AI Assistance**
+
+* Reviewed project modules.
+* Suggested improvements for message prioritization.
+* Recommended clearer separation between deterministic rules and AI reasoning.
+* Provided optimization suggestions for cleaner code organization.
+
+---
+
+# Session 4 – Documentation
+
+**Tool:** ChatGPT (OpenAI)
+
+**User Request**
+
+* Generate professional project documentation.
+
+**AI Assistance**
+
+* Produced a comprehensive README including:
+
+  * Project overview
+  * System architecture
+  * Directory structure
+  * Installation instructions
+  * Execution steps
+  * Output format
+  * Deployment notes
+
+---
+
+# Session 5 – Debugging & Code Review
+
+**Tool:** ChatGPT and Google AI Studio (Gemini)
+
+**User Request**
+
+* Review the implementation and help resolve runtime issues.
+
+**AI Assistance**
+
+* Assisted with:
+
+  * Python syntax corrections
+  * Loader debugging
+  * Module organization
+  * Error tracing
+  * General code quality improvements
+* Suggested validation checks and defensive programming practices.
+
+---
+
+# Session 6 – Submission Preparation
+
+**Tool:** ChatGPT (OpenAI)
+
+**User Request**
+
+* Prepare the final submission package.
+
+**AI Assistance**
+
+* Reviewed the required submission files.
+* Assisted with:
+
+  * Source code organization
+  * README verification
+  * Output CSV preparation
+  * Submission checklist
+  * Packaging guidance
+
+---
+
+# Development Workflow
+
+AI tools were used throughout development for:
+
+* Project planning
+* Software architecture
+* Code generation
+* Code explanation
+* Debugging assistance
+* Documentation
+* Project organization
+* Submission preparation
+
+The participant manually reviewed, integrated, modified, tested, and finalized all code before submission.
+
+---
+
+# Declaration
+
+This transcript provides a summary of AI-assisted development activities carried out during the implementation of the HackerRank Orchestrate 2026 project.
+
+The final implementation, testing, debugging, validation, and submission were completed by the participant.
+
+No confidential information, credentials, API keys, or proprietary data are included in this transcript.
