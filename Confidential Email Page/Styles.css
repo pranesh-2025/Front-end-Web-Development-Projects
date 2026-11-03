@@ -1,0 +1,58 @@
+body {
+    background-color: #101820;
+    font-family: Arial, sans-serif;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+}
+
+#email {
+    background-color: #f8fafc;
+    color: #1e293b;
+    padding: 50px;
+    margin-top: 50px;
+    width: 500px;
+    border: 2px solid #dc2626;
+    box-sizing: border-box;
+}
+
+#email h2 {
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+#confidential,
+#top-secret {
+    display: inline-block;
+    padding: 10px;
+    margin-left: 10px;
+    border: 2px solid #dc2626;
+    color: #dc2626;
+    font-weight: bold;
+    transform: rotate(-12deg);
+}
+
+#top-secret {
+    transform: rotate(12deg);
+    border-color: #991b1b;
+    color: #991b1b;
+}
+
+#email p {
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+.blurred {
+    filter: blur(3px);
+    background-color: #cbd5e1;
+    padding: 2px 5px;
+}
+
+#email h3 {
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 35px;
+}
